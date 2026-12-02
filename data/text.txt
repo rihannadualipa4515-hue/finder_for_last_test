@@ -1,0 +1,7 @@
+Text Finder is an offline program for searching your own text file.
+Information security protects information from unauthorized access.
+Cybersecurity includes technologies, processes, and practices.
+Maglumat howpsuzlygy maglumatlary rugsatsyz elýeterlilikden goraýar.
+Bilgi güvenliği, bilgilerin korunmasını amaçlar.
+Информационная безопасность защищает информацию от несанкционированного доступа.
+Use one sentence per line for convenient search results.
